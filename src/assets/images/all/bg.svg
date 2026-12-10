@@ -1,0 +1,15 @@
+<svg width="375" height="233" viewBox="0 0 375 233" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="375" height="160" fill="url(#paint0_radial_1_1008)"/>
+<rect width="375" height="233" fill="url(#paint1_radial_1_1008)"/>
+<defs>
+<radialGradient id="paint0_radial_1_1008" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(309.5 -5.27517e-06) rotate(118.887) scale(165.605 155.273)">
+<stop stop-color="#FDD9D9" stop-opacity="0.6"/>
+<stop offset="0.352379" stop-color="#FDD9D9" stop-opacity="0.42"/>
+<stop offset="1" stop-color="#FDD9D9" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint1_radial_1_1008" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(2.52053e-06 130) rotate(20.1275) scale(101.712 129.564)">
+<stop stop-color="#EFC3D0" stop-opacity="0.4"/>
+<stop offset="1" stop-color="#F2D6DE" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>

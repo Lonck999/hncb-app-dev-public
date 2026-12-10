@@ -1,0 +1,29 @@
+// color
+$c_main_text: #3B3F4C;
+$c_red: #ff6174;
+$c_brown: #b8792f;
+$c_gold: #A39161;
+$c_line: #e4eaf5;
+$c_system_blue: #0A84FF;
+$c_error: #EE3424;
+
+// font
+$font_normal: "NotoSansTC";
+$f24: 1.5rem;
+$f20: 1.25rem;
+$f17: 1.0625rem;
+$f16: 1rem;
+$f15: 0.9375rem;
+$f14: 0.875rem;
+$f13: 0.8125rem;
+$f12: 0.75rem;
+$f11: 0.6875rem;
+
+//another
+$shadow: 0px 0px 32px -4px rgba(12, 12, 13, 0.1),
+  0px 4px 8px -4px rgba(12, 12, 13, 0.05);
+
+@font-face {
+  font-family: $font_normal;
+  src: url("@/assets/fonts/NotoSansTC-VariableFont_wght.ttf");
+}

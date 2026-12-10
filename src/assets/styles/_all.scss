@@ -1,0 +1,1064 @@
+body {
+  // font-family: $font_normal;
+  font-size: 16px;
+  color: $c_main_text;
+  line-height: 160%;
+}
+
+header {
+  aspect-ratio: 375/233;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+
+  img {
+    width: 100%;
+  }
+}
+
+nav {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 48px;
+  padding: calc(11px + env(safe-area-inset-top)) 16px;
+
+  & ~ main section {
+    padding: 16px 16px 32px;
+  }
+
+  .backBtn {
+    display: inline-flex;
+    width: 42px;
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    transform: translateY(-50%);
+
+    img {
+      width: 100%;
+    }
+  }
+
+  .navTitle {
+    font-weight: 600;
+  }
+}
+
+main {
+  &:has(.full) {
+    height: calc(100vh - 48px - env(safe-area-inset-top));
+
+    @supports (height: 100dvh) {
+      height: calc(100dvh - 48px - env(safe-area-inset-top));
+    }
+  }
+
+  &:has(.minHeightFull){
+    min-height: calc(100vh - 48px - env(safe-area-inset-top));
+    display: flex;
+    flex-direction: column;
+
+    @supports (height: 100dvh) {
+      min-height: calc(100dvh - 48px - env(safe-area-inset-top));
+    }
+  }
+
+  section {
+    padding: calc(16px + env(safe-area-inset-top)) 16px
+      calc(32px + env(safe-area-inset-bottom));
+
+    &.full {
+      height: 100%;
+    }
+    &.minHeightFull {
+      flex:1;
+    }
+
+    &.logoPage {
+      background: #fff;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      @supports (height: 100dvh) {
+        height: 100dvh;
+      }
+
+      img {
+        width: 317px;
+      }
+    }
+
+    &.teachPage {
+      .card {
+        ul {
+          display: flex;
+          flex-direction: column;
+          gap: 16px 0;
+
+          li {
+            &:not(:last-of-type) {
+              padding-bottom: 16px;
+              border-bottom: 1px solid rgba(#7b828f, 0.5);
+            }
+
+            .listTitle {
+              display: flex;
+              align-items: center;
+              gap: 0 8px;
+
+              b {
+                color: #fff;
+                background: #fe6174;
+                font-size: $f14;
+                font-weight: 700;
+                border-radius: 100px;
+                padding: 2px 10px;
+              }
+
+              i {
+                font-size: $f20;
+                font-weight: 700;
+              }
+            }
+
+            .listText {
+              font-size: $f16;
+              margin-top: 8px;
+            }
+
+            .listBox {
+              &.s1 {
+                display: flex;
+                align-items: flex-start;
+                gap: 0 16px;
+                margin: 12px 0 16px;
+
+                img {
+                  width: 126px;
+                }
+
+                p {
+                  display: flex;
+                  flex-direction: column;
+
+                  b {
+                    font-size: $f12;
+                    line-height: 1.6;
+                  }
+                }
+              }
+
+              &.s2 {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 11px 0;
+                margin-top: 12px;
+
+                img {
+                  width: 85px;
+                }
+
+                p {
+                  font-size: $f12;
+                }
+              }
+
+              &.s3 {
+                text-align: center;
+                margin-top: 8px;
+
+                img {
+                  width: 141px;
+                }
+              }
+            }
+          }
+        }
+      }
+
+      .btnBox {
+        margin-top: 32px;
+      }
+    }
+
+    &.indexPage {
+      .userInfoArea {
+        .t-block {
+          display: flex;
+          flex-direction: column;
+          gap: 8px 0;
+          padding-bottom: 20px;
+          border-bottom: 1px solid $c_line;
+
+          p {
+            font-size: $f20;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            a {
+              display: flex;
+              align-items: center;
+              color: $c_brown;
+              font-size: $f13;
+              font-weight: 600;
+              gap: 0 6px;
+
+              img {
+                height: 8px;
+              }
+            }
+          }
+
+          b {
+            font-size: $f15;
+          }
+        }
+
+        .b-block {
+          padding-top: 20px;
+
+          ul {
+            display: flex;
+            flex-direction: column;
+            gap: 12px 0;
+
+            li {
+              display: flex;
+              justify-content: space-between;
+
+              .title {
+                font-weight: 600;
+              }
+            }
+          }
+        }
+
+        .btnBox {
+          margin-top: 20px;
+
+          .btn {
+            font-weight: 600;
+            height: 40px;
+          }
+        }
+      }
+
+      .pageTitle {
+        margin: 24px 0 16px;
+      }
+    }
+
+    &.registerPage {
+      .registerArea {
+        .registerBox {
+          padding-left: 8px;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+
+          p {
+            font-size: $f20;
+            font-weight: 7 00;
+            line-height: 160%;
+            white-space: nowrap;
+          }
+
+          img {
+            width: 206px;
+          }
+        }
+
+        .btnBox {
+        }
+      }
+      .remindInfo {
+        display: flex;
+        align-items: center;
+        gap: 0 8px;
+        background: #fdf7f7;
+        padding-left: 8px;
+        margin-top: 16px;
+        border-radius: 16px;
+        box-shadow: $shadow;
+        margin-top: 24px;
+
+        img {
+          width: 84px;
+        }
+
+        .info {
+          display: flex;
+          flex-direction: column;
+          gap: 4px 0;
+
+          .title {
+            font-size: $f15;
+            font-weight: 600;
+          }
+        }
+      }
+
+      .pageTitle {
+        margin: 27px 0 16px;
+      }
+    }
+
+    &.accountDetailsPage {
+      .card {
+        margin-top: 16px;
+
+        .recordList {
+          display: flex;
+          flex-direction: column;
+          gap: 16px 0;
+
+          li {
+            display: flex;
+            justify-content: space-between;
+
+            &:not(:last-of-type) {
+              padding-bottom: 16px;
+              border-bottom: 1px solid rgba(#7b828f, 0.5);
+            }
+
+            .title {
+              font-size: $f16;
+              font-weight: 600;
+            }
+
+            .text {
+              display: flex;
+              flex-direction: column;
+
+              b {
+                font-size: $f14;
+              }
+            }
+          }
+        }
+
+        .infoList {
+          display: flex;
+          flex-direction: column;
+          gap: 12px 0;
+
+          li {
+            display: flex;
+            justify-content: space-between;
+
+            .title {
+              font-size: $f16;
+              font-weight: 600;
+            }
+
+            .text {
+              font-size: $f16;
+            }
+          }
+        }
+
+        .btnBox {
+          margin-top: 20px;
+        }
+      }
+    }
+
+    &.authConfirmPage {
+      display: flex;
+      flex-direction: column;
+
+      .termsArea {
+        background: #fff;
+        padding: 24px 20px;
+        border-radius: 16px;
+        box-shadow: $shadow;
+        height: 100%;
+        overflow-y: auto;
+
+        &.inputCode {
+          .infoText {
+            text-align: center;
+
+            b {
+              color: $c_gold;
+              font-weight: 600;
+            }
+
+            strong {
+              font-weight: 600;
+            }
+          }
+
+          .inputTitle {
+            margin-top: 40px;
+            font-weight: 600;
+            text-align: center;
+          }
+
+          form {
+            flex-direction: row;
+            align-items: center;
+            margin-top: 12px;
+            gap: 0 14px;
+
+            .textBox {
+              label {
+                input {
+                  background: #e7e7e7;
+                  height: 46px;
+                  font-weight: 700;
+                  font-size: $f24;
+                  padding: 0;
+                  text-align: center;
+                }
+              }
+            }
+          }
+
+          .remindText {
+            text-align: center;
+            font-size: $f12;
+            margin-top: 12px;
+
+            b {
+              font-size: $f16;
+              color: $c_gold;
+              font-weight: 700;
+            }
+          }
+
+          .btnBox {
+            margin-top: 12px;
+            justify-content: center;
+
+            .btn {
+              width: auto;
+            }
+          }
+        }
+
+        &.device {
+          padding: 24px 32px;
+
+          .deviceBox {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 0 16px;
+            background: rgba(#ffe6e2, 0.3);
+            border-radius: 16px;
+            border: 1px solid $c_red;
+            padding: 16px;
+
+            img {
+              width: 38px;
+            }
+
+            .info {
+              .title {
+                font-size: $f14;
+                font-weight: 500;
+              }
+
+              .text {
+                font-size: $f14;
+                font-weight: 700;
+                color: $c_gold;
+              }
+            }
+          }
+
+          .deviceText {
+            margin-top: 10px;
+            text-align: center;
+            font-size: $f12;
+          }
+        }
+
+        .checkBox {
+          margin-top: 4px;
+        }
+      }
+
+      > .btnBox {
+        margin-top: 32px;
+      }
+    }
+
+    &.fidoAuthPage {
+      display: flex;
+      flex-direction: column;
+
+      .fullImg {
+        width: calc(100% + 32px);
+        margin-left: -16px;
+        max-width: none;
+      }
+
+      .btnCard {
+        margin-top: 16px;
+      }
+
+      .pageText {
+        margin-top: auto;
+      }
+
+      .btnBox {
+        margin-top: 24px;
+      }
+    }
+
+    &.QrRegisterPage {
+      width: 100%;
+      height: 100%;
+      max-height: 100%;
+      background: #c7c7c7;
+      padding: 0;
+
+      .QrRegisterArea {
+        .topBox,
+        .bottomBox {
+          width: 100%;
+          height: 15.3vh;
+          background: rgba(#000, 0.5);
+        }
+
+        .topBox {
+          position: absolute;
+          top: 0;
+          left: 0;
+          padding-top: env(safe-area-inset-top);
+
+          .carlBox {
+            padding: 10px 24px 0;
+            display: flex;
+            justify-content: space-between;
+
+            .flash {
+              display: inline-flex;
+              width: 24px;
+
+              img {
+                width: 100%;
+              }
+            }
+
+            p {
+              font-size: $f20;
+              font-weight: 700;
+              color: #fff;
+            }
+
+            .close {
+              display: inline-flex;
+              width: 24px;
+
+              img {
+                width: 100%;
+              }
+            }
+          }
+        }
+
+        .bottomBox {
+          display: flex;
+          position: absolute;
+          left: 0;
+          bottom: 0;
+
+          p {
+            color: #fff;
+            margin: 16px auto 0;
+          }
+        }
+      }
+    }
+  }
+}
+
+.btnBox {
+  display: flex;
+  gap: 0 8px;
+
+  &.column {
+    flex-direction: column;
+    gap: 16px 0;
+
+    .btn {
+      height: 40px;
+    }
+  }
+
+  .btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: $c_red;
+    gap: 0 6px;
+    padding: 8px 16px;
+    border-radius: 4px;
+    box-shadow: 2px 4px 8px rgba(#ff5f75, 0.27);
+    width: 100%;
+    height: 48px;
+    color: #fff;
+    font-size: $f15;
+    font-weight: 500;
+
+    &.white {
+      background: #fff;
+      color: $c_red;
+      box-shadow: 0px 2px 8px rgba(#b4b4b4, 0.4);
+    }
+
+    &.round {
+      border-radius: 100px;
+      font-size: $f12;
+      font-weight: 500;
+      padding: 8px 16px;
+      height: 32px;
+      box-shadow: none;
+
+      &.gray {
+        background: #eeeeee;
+        color: $c_main_text;
+      }
+    }
+
+    &.line {
+      background: #fff;
+      border: 1px solid $c_line;
+      box-shadow: none;
+      color: $c_main_text;
+      font-weight: 600;
+    }
+
+    &.img-20 {
+      img {
+        width: 20px;
+      }
+    }
+
+    img {
+      width: 24px;
+    }
+  }
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px 20px;
+  box-shadow: $shadow;
+}
+
+.btnCard {
+  display: flex;
+  align-items: center;
+  gap: 0 12px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: $shadow;
+
+  .be {
+    width: 38px;
+  }
+
+  .infoBox {
+    display: flex;
+    flex-direction: column;
+    gap: 8px 0;
+    width: 100%;
+
+    .text {
+      font-size: $f14;
+      font-weight: 500;
+    }
+
+    .linkText {
+      font-size: $f14;
+      font-weight: 700;
+    }
+  }
+
+  .af {
+    width: 24px;
+  }
+}
+
+.pageTitle {
+  font-size: $f20;
+  font-weight: 700;
+}
+
+.pageText {
+  text-align: center;
+  font-size: $f14;
+  font-weight: 500;
+}
+
+.listCard {
+  display: flex;
+  flex-direction: column;
+  gap: 8px 0;
+
+  > li {
+    box-shadow: $shadow;
+    border-radius: 16px;
+
+    a {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding: 16px 12px 16px 16px;
+
+      &.focus {
+        position: relative;
+        padding: 16px 0 8px 0;
+        margin: 0 12px 8px 16px;
+        border-bottom: 1px solid rgba(#7b828f, 0.5);
+
+        & ~ .textContent {
+          grid-template-rows: 1fr;
+          padding-bottom: 16px;
+        }
+
+        img {
+          transform: rotate(90deg);
+        }
+      }
+
+      .infoBox {
+        display: flex;
+        flex-direction: column;
+        gap: 8px 0;
+        overflow: hidden;
+
+        .title {
+          display: flex;
+          align-items: center;
+          gap: 0 8px;
+
+          .tag {
+            width: 49px;
+            aspect-ratio: 49/20;
+            flex-shrink: 0;
+
+            &.top {
+              background: url("@/assets/images/all/top.svg") no-repeat;
+              background-size: 100%;
+            }
+          }
+
+          b {
+            font-size: $f14;
+            font-weight: 500;
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+          }
+        }
+
+        .time {
+          font-size: $f12;
+        }
+      }
+
+      img {
+        width: 24px;
+        transition: transform 0.3s ease-in-out;
+      }
+    }
+
+    .textContent {
+      padding: 0 32px 0 16px;
+      display: grid;
+      grid-template-rows: 0fr;
+      overflow: hidden;
+      transition: all 0.6s ease-in-out;
+
+      ul {
+        min-height: 0;
+
+        li {
+          font-size: $f14;
+        }
+      }
+    }
+  }
+}
+
+.lightBox {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 99;
+  width: 100vw;
+  height: 100vh;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+
+  @supports (height: 100dvh) {
+    height: 100dvh;
+  }
+
+  &.focus {
+    opacity: 1;
+    pointer-events: all;
+
+    .lightMain {
+      transform: translate(-50%, -50%) scale(1);
+    }
+  }
+
+  &.dark {
+    padding: 0 53px;
+
+    .lightMain {
+      padding: 16px 0 0;
+      gap: 8px 0;
+      width: calc(100% - 106px);
+      background: #363636;
+      border-radius: 14px;
+
+      p {
+        color: #fff;
+      }
+
+      .lightTitle {
+        padding: 0 16px;
+        font-size: $f17;
+        font-weight: 600;
+      }
+
+      .lightText {
+        padding: 0 16px;
+        font-size: $f13;
+        white-space: nowrap;
+      }
+
+      .btnBox {
+        border-top: 1px solid rgba(#fff, 0.2);
+        margin-top: 8px;
+
+        .btn {
+          background: none;
+          box-shadow: none;
+          color: $c_system_blue;
+          font-size: $f17;
+          font-weight: 600;
+          height: auto;
+          padding: 11px 0;
+        }
+      }
+    }
+  }
+
+  &.ais {
+    .lightMain {
+      align-items: flex-start;
+    }
+  }
+
+  &.tallGap {
+    .lightMain {
+      gap: 20px 0;
+    }
+  }
+
+  &::before {
+    content: "";
+    background: rgba(#000, 0.5);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+  }
+
+  .lightMain {
+    position: absolute;
+    width: calc(100% - 48px);
+    top: 50%;
+    left: 50%;
+    z-index: 2;
+    background: #fff;
+    border-radius: 16px;
+    padding: 24px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px 0;
+    transform: translate(-50%, -50%) scale(0.8);
+    transition: transform 0.3s ease;
+    max-height: calc(100dvh - 48px);
+    overflow-y: auto;
+
+    p {
+      text-align: center;
+    }
+
+    .lightTitle {
+      font-size: $f20;
+      font-weight: 700;
+    }
+
+    .btnBox {
+      width: 100%;
+
+      &.pt-8 {
+        padding-top: 8px;
+      }
+    }
+  }
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 20px 0;
+
+  .textBox {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px 0;
+
+    &.date {
+      label {
+        position: relative;
+
+        &::after {
+          content: "";
+          position: absolute;
+          top: 50%;
+          right: 16px;
+          transform: translateY(-50%);
+          display: block;
+          width: 24px;
+          aspect-ratio: 1/1;
+          background: url("@/assets/images/all/calendar.svg") no-repeat;
+          background-size: 100%;
+        }
+
+        input {
+          padding-right: 56px;
+        }
+      }
+    }
+
+    &.type_red {
+      position: relative;
+      label {
+        input {
+          border: 1px solid $c_error;
+        }
+      }
+
+      .error_text {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        font-size: $f12;
+        line-height: 1.6;
+        color: $c_error;
+      }
+    }
+
+    .title {
+      font-weight: 600;
+    }
+
+    label {
+      width: 100%;
+
+      input {
+        width: 100%;
+        padding: 12px 16px;
+        border: 1px solid #e4eaf5;
+        border-radius: 8px;
+        font-size: $f16;
+        // font-family: $font_normal;
+
+        &::placeholder {
+          color: #7b828f;
+        }
+
+        &:focus {
+          outline: none;
+        }
+      }
+    }
+  }
+}
+
+.tabBox {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  border: 1px solid #e1e1e1;
+  height: 48px;
+  padding: 4px;
+  border-radius: 6px;
+  background: #fff;
+
+  a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+    height: 100%;
+    color: $c_red;
+    font-size: $f16;
+    border-radius: 4px;
+
+    &.focus {
+      color: #fff;
+      background: $c_red;
+      font-weight: 500;
+      box-shadow: 0 5px 10px rgba(#f889b1, 0.45);
+    }
+  }
+}
+
+.checkBox {
+  display: flex;
+  gap: 0 12px;
+
+  b {
+    margin-top: 4px;
+    flex-shrink: 0;
+    width: 16px;
+    aspect-ratio: 1/1;
+    background: url("@/assets/images/all/checkbox.svg") no-repeat;
+    background-size: 100%;
+  }
+
+  input {
+    display: none;
+
+    &:checked ~ b {
+      background: url("@/assets/images/all/checkbox_checked.svg") no-repeat;
+      background-size: 100%;
+    }
+  }
+
+  p {
+    font-size: $f14;
+    color: $c_red;
+    word-break: break-all;
+  }
+}

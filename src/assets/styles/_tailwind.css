@@ -1,0 +1,182 @@
+/* 原有的_reset.scss內容 */
+@layer base{
+    html,
+    body,
+    div,
+    span,
+    applet,
+    object,
+    iframe,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    p,
+    blockquote,
+    pre,
+    a,
+    abbr,
+    acronym,
+    address,
+    big,
+    cite,
+    code,
+    del,
+    dfn,
+    em,
+    img,
+    ins,
+    kbd,
+    q,
+    s,
+    samp,
+    small,
+    strike,
+    strong,
+    sub,
+    tt,
+    var,
+    b,
+    u,
+    center,
+    dl,
+    dt,
+    dd,
+    ol,
+    ul,
+    li,
+    fieldset,
+    form,
+    label,
+    legend,
+    table,
+    caption,
+    tbody,
+    tfoot,
+    thead,
+    tr,
+    th,
+    td,
+    article,
+    aside,
+    canvas,
+    details,
+    embed,
+    figure,
+    figcaption,
+    footer,
+    header,
+    hgroup,
+    menu,
+    nav,
+    output,
+    ruby,
+    section,
+    summary,
+    time,
+    mark,
+    audio,
+    video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+    }
+    /* HTML5 display-role reset for older browsers */
+    article,
+    aside,
+    details,
+    figcaption,
+    figure,
+    footer,
+    header,
+    hgroup,
+    menu,
+    nav,
+    section {
+    display: block;
+    }
+    ol,
+    ul {
+    list-style: none;
+    }
+    blockquote,
+    q {
+    quotes: none;
+    }
+    blockquote:before,
+    blockquote:after,
+    q:before,
+    q:after {
+    content: "";
+    content: none;
+    }
+    table {
+    border-collapse: collapse;
+    border-spacing: 0;
+    }
+    *,
+    *::before,
+    *::after {
+    box-sizing: border-box;
+    }
+    a {
+    text-decoration: none;
+    color: inherit;
+    }
+    img {
+    vertical-align: bottom;
+    max-width: 100%;
+    }
+    video {
+    max-width: 100%;
+    }
+    i{
+    font-style: normal;
+    }
+
+}
+
+@import "tailwindcss";
+
+@theme{
+    /* 自訂tailwind顏色變數 */
+    --color-red: #ff6174;
+    --color-brown : #b8792f;
+    --color-gold : #A39161;
+    --color-light : #e4eaf5;
+    --color-system-blue: #0A84FF;
+    --color-error : #EE3424;
+    --color-dark : #3B3F4C;
+    --color-muted : #7B828F;
+    --color-success : #32BA7C;
+
+    /* 自訂tailwind字體大小 */
+    --text-24: 1.5rem;
+    --text-20: 1.25rem;
+    --text-17: 1.0625rem;
+    --text-16: 1rem;
+    --text-15: 0.9375rem;
+    --text-14: 0.875rem;
+    --text-13: 0.8125rem;
+    --text-12: 0.75rem;
+    --text-11: 0.6875rem;
+
+    /* 自訂tailwind字重 */
+    --font-weight-300: 300;
+    --font-weight-400: 400;
+    --font-weight-500: 500;
+    --font-weight-600: 600;
+    --font-weight-700: 700;
+    --font-weight-800: 800;
+
+
+
+    /* 覆蓋tailwind預設shadow值 */
+    --shadow: 0px 0px 32px -4px rgba(12, 12, 13, 0.1),
+    0px 4px 8px -4px rgba(12, 12, 13, 0.05);
+}
